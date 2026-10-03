@@ -1,0 +1,190 @@
+%-------------------------
+% Resume in Latex
+% Author : Travis Fernandes
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\input{glyphtounicode}
+
+\hypersetup{
+    pdftitle={Travis Samson Fernandes - Resume},
+    pdfauthor={Travis Samson Fernandes},
+    pdfsubject={IT Security / SOC / Vulnerability Assessment Resume},
+    pdfkeywords={IT Security, SOC, SIEM, Wazuh, Incident Response, Vulnerability Assessment, Log Analysis, AWS, Azure, Linux}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-4pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape TRAVIS FERNANDES} \\ \vspace{1pt}
+    \small +91 8329183485 $|$
+    \href{mailto:travisfernandes2327@gmail.com}{\underline{travisfernandes2327@gmail.com}} $|$
+    \href{https://linkedin.com/in/travisfernandez}{\underline{linkedin.com/in/travisfernandez}} $|$
+    \href{https://github.com/travis2319}{\underline{github.com/travis2319}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Professional Summary}
+\small{IT professional with 1.7 years of hands-on experience in \textbf{security monitoring, log analysis, and
+incident troubleshooting} across production Linux/Windows, cloud (AWS, Azure), and CI/CD environments.
+Experienced investigating \textbf{Wazuh} SIEM alerts and authentication/system logs, and running
+\textbf{vulnerability and dependency scanning} (SonarQube, OWASP Dependency-Check, Trivy) in a DevSecOps
+workflow. Comfortable owning ticket-based incidents end-to-end -- investigation, root-cause analysis,
+remediation, and documentation -- with a solid grounding in networking, OS hardening, and cloud security
+fundamentals.}
+\vspace{2pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {JR. SYSOPS ENGINEER}{Mar 2025 -- Present}
+      {Trellissoft Technologies}{Panaji, Goa}
+      \resumeItemListStart
+        \resumeItem{Monitored production infrastructure using \textbf{Wazuh SIEM}, \textbf{Zabbix}, and
+        \textbf{Grafana/Prometheus} -- investigating security and availability alerts, reviewing agent and
+        log data, and triaging incidents by severity and business impact}
+        \resumeItem{Handled application and system security incidents end-to-end via \textbf{osTicket} and
+        \textbf{Redmine}: alert validation, root-cause investigation, remediation, and closure documentation
+        for availability and security-related events}
+        \resumeItem{Ran \textbf{vulnerability and dependency scanning} in the CI/CD pipeline using
+        \textbf{SonarQube} (static analysis/SAST), \textbf{OWASP Dependency-Check}, and \textbf{Trivy}
+        (container image scanning) -- validating findings and gating releases on unresolved vulnerabilities}
+        \resumeItem{Engineered an \textbf{automated rollback mechanism} in Jenkins CI/CD, cutting deployment
+        failure recovery time \textbf{from hours to under 15 minutes} and removing manual intervention for
+        failed releases}
+        \resumeItem{Reviewed and hardened \textbf{Linux/Windows server} configurations, \textbf{Nginx}
+        reverse proxies, DNS, and \textbf{SSL/TLS} certificates, reducing exposed services and misconfiguration risk}
+        \resumeItem{Designed \textbf{Disaster Recovery} runbooks and automated backup/restoration procedures
+        for critical production systems, improving recovery readiness}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {RESEARCH INTERN}{Nov 2023 -- Jul 2025}
+      {BITS Goa}{Goa}
+      \resumeItemListStart
+        \resumeItem{Engineered an \textbf{automotive black box} prototype capturing telemetry, driver inputs,
+        and environmental data during accidents}
+        \resumeItem{Streamlined \textbf{real-time OBD-II} data collection, local storage, and secure server
+        transmission for machine learning analysis}
+        \resumeItem{Built a \textbf{mobile app} to deliver diagnostic insights and vehicle health metrics}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+        {\textbf{CI/CD Pipeline with DevSecOps \& Terraform Infrastructure}}{2025}
+        \resumeItemListStart
+          \resumeItem{Designed an end-to-end Jenkins CI/CD pipeline embedding \textbf{DevSecOps} security gates
+          -- \textbf{SAST, dependency scanning, and container/IaC scanning} -- before every deployment}
+          \resumeItem{Provisioned multi-stage \textbf{dev/staging/prod} infrastructure using Terraform with a
+          remote state-locked backend for safe, collaborative infrastructure changes}
+        \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Police Hackathon -- 1st Place} $|$ \emph{Next.js, TailwindCSS, QR Integration}}{Sep 2024}
+          \resumeItemListStart
+            \resumeItem{Built a violation pass generation system integrated with the Goa Police e-challan
+            database, with tamper-resistant QR verification mechanisms}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+    \resumeSubHeadingListStart
+        \resumeProjectHeading
+            {\textbf{Google Cybersecurity Certificate} $|$ \emph{Google, Coursera}}{\href{https://www.credly.com/badges/81c78d5d-02ce-40f2-b0c7-923a9c7ede4f/public_url}{Link} $|$ Jan 2023}
+            \resumeItemListStart
+                \resumeItem{Covers network security fundamentals, threat analysis, \textbf{SIEM tools}, and
+                the incident response lifecycle}
+            \resumeItemListEnd
+        \resumeProjectHeading
+            {\textbf{AWS Cloud Practitioner (CLF-C02)} $|$ \emph{Amazon Web Services, Udemy}}{\href{https://www.credly.com/badges/16e29a40-4262-4768-9bae-9c7769fe84a7/public_url}{Link} $|$ April 2026}
+            \resumeItemListStart
+                \resumeItem{Covers AWS core services, cloud security, and identity/access fundamentals}
+            \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Security Monitoring \& Vulnerability Assessment}{: Wazuh (SIEM, log analysis, FIM), SonarQube (SAST), OWASP Dependency-Check, Trivy (container scanning), Zabbix, Grafana/Prometheus} \\
+     \textbf{Networking \& Systems Hardening}{: Linux, Windows, TCP/IP, DNS, SSL/TLS, Firewall, VPN, NAT, Nginx} \\
+     \textbf{Incident \& Ticket Management}{: osTicket, Redmine, Root Cause Analysis, Incident Documentation} \\
+     \textbf{Cloud Platforms}{: AWS, Azure} \\
+     \textbf{Automation \& Scripting}{: Python, Bash, Ansible, Terraform, C/C++, Go} \\
+     \textbf{DevOps \& Infrastructure}{: Docker, Kubernetes, Jenkins, Proxmox, Chef, CI/CD} \\
+     \textbf{Databases}{: MySQL, PostgreSQL, MSSQL, SQL} \\
+    }}
+ \end{itemize}
+
+\end{document}
